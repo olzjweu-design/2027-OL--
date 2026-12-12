@@ -15,7 +15,7 @@
 | 任务 | 内容 | 需要提交 |
 | --- | --- | --- |
 | 任务01：Frameworks | 参考跃鹿 basic_framework 编写分层框架（UART/CAN/I2C/SPI、错误码、跨型号移植等） | 代码 + 开发文档 + AI Agent Session 记录 |
-| 任务02：Gimbal Master | yaw-pitch 二轴自稳云台，BMI088 上电自校准与零漂抑制，蓝牙控制，上位机调参 | 代码 + 电气拓扑图 + 开发文档 + 演示视频 |
+| 任务02：Gimbal Master | yaw-pitch 二轴自稳云台，BMI088 上电自校准与零漂抑制，蓝牙控制，上位机调参 | 代码 + 电气拓扑图 + 开发文档 |
 
 ---
 
@@ -50,7 +50,7 @@
 
    ```text
    OL-2027-EC/
-   ├── README.md            # 作品首页：完成了什么、文档入口、视频链接
+   ├── README.md            # 作品首页：完成了什么、文档入口
    ├── task01-framework/    # 任务01 工程
    ├── task02-gimbal/       # 任务02 下位机工程
    ├── host-tool/           # 任务02 上位机
@@ -86,14 +86,6 @@
 | ChatGPT / Claude / Kimi / 豆包 / DeepSeek 等网页版 | 使用“分享”生成链接写进 `ai-sessions/README.md`，并另存一份文本或截图（链接可能失效） |
 
 提交前**务必删除 API Key、Token、账号密码**等敏感信息。
-
-### 演示视频（任务02）
-
-- **不要把视频直接 commit 进仓库**（GitHub 单文件超过 100 MB 会被拒绝，大文件也会让仓库很难克隆）。
-- 二选一：
-  - 上传到 **B 站**，把视频链接写进 README；
-  - 在你的仓库 **Releases → Draft a new release** 中把视频作为附件上传（单个附件最大 2 GB），把下载链接写进 README。
-- 视频需包含：静止自稳、蓝牙指向、上位机在线调参。
 
 ---
 

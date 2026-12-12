@@ -35,13 +35,6 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: video
-    attributes:
-      label: 任务02 演示视频链接
-      description: B 站链接或仓库 Release 附件链接；没做任务02 可留空
-      placeholder: https://www.bilibili.com/video/...
-
   - type: textarea
     id: notes
     attributes:
