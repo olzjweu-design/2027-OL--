@@ -1,0 +1,62 @@
+name: 考核提交
+description: 2027 赛季电控组招新考核作品提交（每人只开一个 Issue）
+title: "[提交] 你的姓名"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认：代码、开发文档、AI Session 记录都已 push 到**你自己的** GitHub 仓库。
+        本 Issue 的**创建时间**即为提交时间，截止时间 **2027-02-21 23:59**。
+        ⚠️ Issue 是公开的，请不要填写手机号、学号、QQ 等个人信息。
+
+  - type: input
+    id: name
+    attributes:
+      label: 姓名
+      placeholder: 张三
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: 作品仓库链接
+      description: 你自己的 GitHub 仓库地址。私有仓库请先在 Settings → Collaborators 邀请 olzjweu-design。
+      placeholder: https://github.com/你的用户名/仓库名
+    validations:
+      required: true
+
+  - type: input
+    id: commit
+    attributes:
+      label: 最终 commit 的 SHA
+      description: 评分以这个 commit 为准。在仓库首页点 commits，复制最新一条右侧的 7 位或 40 位编号；或运行 git rev-parse HEAD。
+      placeholder: 例如 a1b2c3d
+    validations:
+      required: true
+
+  - type: input
+    id: video
+    attributes:
+      label: 任务02 演示视频链接
+      description: B 站链接或仓库 Release 附件链接；没做任务02 可留空
+      placeholder: https://www.bilibili.com/video/...
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 完成情况说明
+      description: 写清楚完成了哪些任务、完成到哪一步，以及文档入口、想让评审重点看的地方等
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 仓库保留了完整的 commit 记录（不是只有一个“最终版”）
+          required: true
+        - label: AI Agent Session 记录已放在仓库中，并已删除 API Key、密码等敏感信息
+          required: true
+        - label: 如果仓库是私有的，我已邀请 olzjweu-design 为 Collaborator
